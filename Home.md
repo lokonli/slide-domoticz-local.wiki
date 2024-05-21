@@ -1,3 +1,6 @@
+## Reset button
+
+
 ## After setup
 
 If you follow the installation instructions Domoticz should create the following two devices for every slide you have.
