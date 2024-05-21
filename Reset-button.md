@@ -1,0 +1,1 @@
+![image](https://github.com/lokonli/slide-domoticz-local/assets/22852111/8a785c16-0a5b-4445-9e2d-8bffe11a44b5)
